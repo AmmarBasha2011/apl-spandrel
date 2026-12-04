@@ -1,0 +1,20 @@
+{
+  "name": "spandrel",
+  "package": "spandrel",
+  "version": "1.0.0",
+  "title": "مكتبة spandrel — مكتبة spandrel للغة APL للغة APL",
+  "description": "مكتبة spandrel للغة APL. كلمات عربية للغة APL تلف حزمة spandrel.",
+  "entry": "spandrel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spandrel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spandrel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spandrel"
+}
